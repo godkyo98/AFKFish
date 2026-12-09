@@ -23,7 +23,7 @@
 
 ## 📌 Compatibility
 
-* **Minecraft:** `26.2` & `26.3`
+* **Minecraft:** `26.x`
 * **Fabric Loader:** `>= 0.18.5`
 * **Java:** Target runtime versions (Java 21 / Java 25)
 
