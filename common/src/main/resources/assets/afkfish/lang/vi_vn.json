@@ -1,0 +1,60 @@
+{
+  "key.afkfish.open_gui": "Mở giao diện AFKFish",
+  "modmenu.nameTranslation.afkfish": "AFKFish",
+  "modmenu.descriptionTranslation.afkfish": "Tự động thu dây và quăng cần khi bạn câu được cá.",
+
+  "options.afkfish.title": "Cài đặt AFKFish",
+
+  "options.afkfish.toggle.on": "\u00A7aBật",
+  "options.afkfish.toggle.off": "\u00A7eTắt",
+
+  "options.afkfish.enable.title": "Bật tính năng AFKFish",
+  "options.afkfish.enable.tooltip": "Bật hoặc tắt toàn bộ mod.",
+
+  "options.afkfish.multirod.title": "Bật MultiRod",
+  "options.afkfish.multirod.tooltip_0": "Quay vòng qua tất cả",
+  "options.afkfish.multirod.tooltip_1": "Các thanh có sẵn trong hotbar,",
+  "options.afkfish.multirod.tooltip_2": "Chuyển sang cái bên tiếp khi chúng bị hỏng.",
+
+  "options.afkfish.break_protection.title": "Bật tính năng bảo vệ ngắt",
+  "options.afkfish.break_protection.tooltip_0": "Ngừng sử dụng cần câu có mức thấp",
+  "options.afkfish.break_protection.tooltip_1": "Độ bền trước khi chúng bị hỏng",
+
+  "options.afkfish.persistent.title": "Bật chế độ liên tục",
+  "options.afkfish.persistent.tooltip_0": "Bật tính năng luôn giữ lưỡi câu",
+  "options.afkfish.persistent.tooltip_1": "Ném bất cứ khi nào có cần câu trong tay",
+  "options.afkfish.persistent.tooltip_2": "Kiểm tra 10 giây một lần và làm lại",
+  "options.afkfish.persistent.tooltip_3": "Nếu cần",
+  "options.afkfish.persistent.tooltip_4": "Điều này hữu ích cho các vấn đề về độ trễ hoặc khi",
+  "options.afkfish.persistent.tooltip_5": "Câu cá trong thời gian dài",
+
+  "options.afkfish.sound.title": "Sử dụng tính năng phát hiện âm thanh",
+  "options.afkfish.sound.tooltip_0": "\u00A76Mới hơn, dựa trên khả năng phát hiện chính xác hơn",
+  "options.afkfish.sound.tooltip_1": "\u00A76Trên âm thanh phao chứ không phải",
+  "options.afkfish.sound.tooltip_2": "\u00A76Phát hiện chuyển động của lưỡi câu tiêu chuẩn",
+  "options.afkfish.sound.tooltip_3": "- Bạn cần ở gần lưỡi câu",
+  "options.afkfish.sound.tooltip_4": "  để tính năng này hoạt động",
+  "options.afkfish.sound.tooltip_5": "- Nếu lưỡi câu của người chơi khác ở gần",
+  "options.afkfish.sound.tooltip_6": "  của bạn, nó có thể kích hoạt nhầm!",
+  "options.afkfish.sound.tooltip_7": "\u00A7cTùy chọn này chỉ ảnh hưởng",
+  "options.afkfish.sound.tooltip_8": "\u00A7cMultiplayer. Singleplayer sử dụng cơ chế riêng",
+  "options.afkfish.sound.tooltip_9": "\u00A7cđể phát hiện.",
+
+  "options.afkfish.multiplayer_compat.title": "Buộc phát hiện nhiều người chơi (Tương thích Mod)",
+  "options.afkfish.multiplayer_compat.tooltip_0": "Bắt buộc sử dụng phát hiện nhiều người chơi",
+  "options.afkfish.multiplayer_compat.tooltip_1": "khi đang ở chế độ chơi đơn",
+  "options.afkfish.multiplayer_compat.tooltip_2": "Điều này giúp tương thích với các mod của bên thứ ba",
+
+  "options.afkfish.recast_delay.title": "Độ trễ quăng lại (ms)",
+  "options.afkfish.recast_delay.value": "%d ms",
+  "options.afkfish.recast_delay.tooltip_0": "Điều chỉnh độ trễ giữa lúc câu được cá",
+  "options.afkfish.recast_delay.tooltip_1": "và lúc quăng lại cần câu",
+
+  "options.afkfish.clear_regex.title": "Mẫu trò chuyện xóa Lag",
+  "options.afkfish.clear_regex.tooltip_0": "Quăng lại cần câu khi",
+  "options.afkfish.clear_regex.tooltip_1": "mẫu này khớp với tin nhắn trò chuyện",
+  "options.afkfish.clear_regex.tooltip_2": "\u00A76Mẫu này là \u00A7aBiểu thức chính quy\u00A76.",
+
+  "options.afkfish.basic.title": "Cài đặt cơ bản",
+  "options.afkfish.advanced.title": "Cài đặt nâng cao"
+}

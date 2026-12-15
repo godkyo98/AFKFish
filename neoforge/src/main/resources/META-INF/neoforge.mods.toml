@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "GPL-3.0"
+
+[[mods]]
+modId = "afkfish"
+version = "${version}"
+displayName = "AFKFish"
+displayURL = "https://kyo-series-and-game.web.app/"
+iconFile = "assets/afkfish/icon.png"
+authors = "Kyo"
+description = '''
+It automatically retrieves the line and casts the rod when you catch a fish.
+'''
+
+[[mixins]]
+config = "afkfish.mixins.json"
+
+[[dependencies.afkfish]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.4,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.afkfish]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "CLIENT"

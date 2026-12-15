@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "afkfish",
+  "version": "${version}",
+  "name": "AFKFish",
+  "description": "It automatically retrieves the line and casts the rod when you catch a fish.",
+  "authors": [
+    "Kyo"
+  ],
+  "contact": {
+    "homepage": "https://kyo-series-and-game.web.app/"
+  },
+
+  "icon": "assets/afkfish/icon.png",
+
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "Kyo.afkfish.fabric.FabricModAFKFish"
+    ],
+    "modmenu": [
+      "Kyo.afkfish.fabric.ModMenuApiAFKFish"
+    ]
+  },
+  "mixins": [
+    "afkfish.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

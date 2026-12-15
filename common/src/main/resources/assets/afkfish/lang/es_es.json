@@ -1,0 +1,60 @@
+{
+  "key.afkfish.open_gui": "Abrir menú de AFKFish",
+  "modmenu.nameTranslation.afkfish": "AFKFish",
+  "modmenu.descriptionTranslation.afkfish": "Recoge la línea y lanza la caña automáticamente cuando pescas un pez.",
+
+  "options.afkfish.title": "Configuración de AFKFish",
+
+  "options.afkfish.toggle.on": "\u00A7aActivado",
+  "options.afkfish.toggle.off": "\u00A7eDesactivado",
+
+  "options.afkfish.enable.title": "Activar AFKFish",
+  "options.afkfish.enable.tooltip": "Activa o desactiva el mod por completo.",
+
+  "options.afkfish.multirod.title": "Activar MultiRod",
+  "options.afkfish.multirod.tooltip_0": "Alterna entre todas las cañas",
+  "options.afkfish.multirod.tooltip_1": "disponibles en la barra de acceso rápido,",
+  "options.afkfish.multirod.tooltip_2": "pasando a la siguiente cuando se rompen.",
+
+  "options.afkfish.break_protection.title": "Activar protección de rotura",
+  "options.afkfish.break_protection.tooltip_0": "Deja de usar cañas con baja durabilidad",
+  "options.afkfish.break_protection.tooltip_1": "antes de que se rompan.",
+
+  "options.afkfish.persistent.title": "Activar modo persistente",
+  "options.afkfish.persistent.tooltip_0": "Activa esto para mantener el anzuelo lanzado",
+  "options.afkfish.persistent.tooltip_1": "siempre que tengas una caña en la mano.",
+  "options.afkfish.persistent.tooltip_2": "Comprueba cada 10 segundos y relanza",
+  "options.afkfish.persistent.tooltip_3": "si es necesario.",
+  "options.afkfish.persistent.tooltip_4": "Útil para problemas de lag o al pescar",
+  "options.afkfish.persistent.tooltip_5": "durante largos periodos de tiempo.",
+
+  "options.afkfish.sound.title": "Usar detección de sonido",
+  "options.afkfish.sound.tooltip_0": "\u00A76Detección más nueva y precisa basada",
+  "options.afkfish.sound.tooltip_1": "\u00A76en el sonido de la boya en lugar de la",
+  "options.afkfish.sound.tooltip_2": "\u00A76detección de movimiento estándar.",
+  "options.afkfish.sound.tooltip_3": "- Debes estar algo cerca del anzuelo",
+  "options.afkfish.sound.tooltip_4": "  para que esto funcione.",
+  "options.afkfish.sound.tooltip_5": "- Si hay anzuelos de otros jugadores cerca",
+  "options.afkfish.sound.tooltip_6": "  del tuyo, ¡podría activar una captura falsa!",
+  "options.afkfish.sound.tooltip_7": "\u00A7cNota: esta opción solo afecta al",
+  "options.afkfish.sound.tooltip_8": "\u00A7cmultijugador. El modo de un jugador usa",
+  "options.afkfish.sound.tooltip_9": "\u00A7csu propia detección.",
+
+  "options.afkfish.multiplayer_compat.title": "Forzar detección multijugador (Compatibilidad)",
+  "options.afkfish.multiplayer_compat.tooltip_0": "Fuerza el uso de la detección multijugador",
+  "options.afkfish.multiplayer_compat.tooltip_1": "mientras estás en el modo de un jugador.",
+  "options.afkfish.multiplayer_compat.tooltip_2": "Proporciona compatibilidad con mods de terceros.",
+
+  "options.afkfish.recast_delay.title": "Retraso de relanzamiento (ms)",
+  "options.afkfish.recast_delay.value": "%d ms",
+  "options.afkfish.recast_delay.tooltip_0": "Ajusta el tiempo entre capturar un pez",
+  "options.afkfish.recast_delay.tooltip_1": "y volver a lanzar la caña.",
+
+  "options.afkfish.clear_regex.title": "Patrón de chat para ClearLag",
+  "options.afkfish.clear_regex.tooltip_0": "Relanza la caña de pescar cuando",
+  "options.afkfish.clear_regex.tooltip_1": "este patrón coincida en el chat.",
+  "options.afkfish.clear_regex.tooltip_2": "\u00A76Este patrón es una \u00A7aExpresión Regular\u00A76.",
+
+  "options.afkfish.basic.title": "Opciones básicas",
+  "options.afkfish.advanced.title": "Opciones avanzadas"
+}

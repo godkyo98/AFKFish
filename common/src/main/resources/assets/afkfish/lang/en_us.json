@@ -1,0 +1,60 @@
+{
+  "key.afkfish.open_gui": "Open AFKFish GUI",
+  "modmenu.nameTranslation.afkfish": "AFKFish",
+  "modmenu.descriptionTranslation.afkfish": "It automatically retrieves the line and casts the rod when you catch a fish.",
+
+  "options.afkfish.title": "AFKFish Settings",
+
+  "options.afkfish.toggle.on": "\u00A7aOn",
+  "options.afkfish.toggle.off": "\u00A7eOff",
+
+  "options.afkfish.enable.title": "Enable AFKFish",
+  "options.afkfish.enable.tooltip": "Toggles the entire mod on or off.",
+
+  "options.afkfish.multirod.title": "Enable MultiRod",
+  "options.afkfish.multirod.tooltip_0": "Cycles through all of the",
+  "options.afkfish.multirod.tooltip_1": "available rods in the hotbar,",
+  "options.afkfish.multirod.tooltip_2": "moving to the next as they break.",
+
+  "options.afkfish.break_protection.title": "Enable Break Protection",
+  "options.afkfish.break_protection.tooltip_0": "Stop using rods with low",
+  "options.afkfish.break_protection.tooltip_1": "durability before they break.",
+
+  "options.afkfish.persistent.title": "Enable Persistent Mode",
+  "options.afkfish.persistent.tooltip_0": "Enable this to always keep the fish hook",
+  "options.afkfish.persistent.tooltip_1": "cast whenever a rod is in hand.",
+  "options.afkfish.persistent.tooltip_2": "Checks every 10 seconds and recasts",
+  "options.afkfish.persistent.tooltip_3": "if needed.",
+  "options.afkfish.persistent.tooltip_4": "This is useful for lag issues or when",
+  "options.afkfish.persistent.tooltip_5": "fishing for long periods of time.",
+
+  "options.afkfish.sound.title": "Use Sound Detection",
+  "options.afkfish.sound.tooltip_0": "\u00A76Newer, more accurate detection based",
+  "options.afkfish.sound.tooltip_1": "\u00A76on bobber sounds rather than the",
+  "options.afkfish.sound.tooltip_2": "\u00A76standard hook movement detection.",
+  "options.afkfish.sound.tooltip_3": "- You must be somewhat close to the",
+  "options.afkfish.sound.tooltip_4": "  hook for this to work.",
+  "options.afkfish.sound.tooltip_5": "- If other players' hooks are near",
+  "options.afkfish.sound.tooltip_6": "  yours, it can falsely trigger a catch!",
+  "options.afkfish.sound.tooltip_7": "\u00A7cNote: this option only affects",
+  "options.afkfish.sound.tooltip_8": "\u00A7cmultiplayer. Singleplayer uses its own",
+  "options.afkfish.sound.tooltip_9": "\u00A7cdetection.",
+
+  "options.afkfish.multiplayer_compat.title": "Force Multiplayer Detection (Mod Compatibility)",
+  "options.afkfish.multiplayer_compat.tooltip_0": "Forces the use of multiplayer",
+  "options.afkfish.multiplayer_compat.tooltip_1": "detection while in singleplayer.",
+  "options.afkfish.multiplayer_compat.tooltip_2": "This provides compatibility with third party mods.",
+
+  "options.afkfish.recast_delay.title": "Recast Delay (ms)",
+  "options.afkfish.recast_delay.value": "%d ms",
+  "options.afkfish.recast_delay.tooltip_0": "Adjusts the delay between catching",
+  "options.afkfish.recast_delay.tooltip_1": "a fish and recasting the rod.",
+
+  "options.afkfish.clear_regex.title": "ClearLag Chat Pattern",
+  "options.afkfish.clear_regex.tooltip_0": "Recast the fishing rod when",
+  "options.afkfish.clear_regex.tooltip_1": "this pattern is matched in chat.",
+  "options.afkfish.clear_regex.tooltip_2": "\u00A76This pattern is a \u00A7aRegular Expression\u00A76.",
+
+  "options.afkfish.basic.title": "Basic Options",
+  "options.afkfish.advanced.title": "Advanced Options"
+}

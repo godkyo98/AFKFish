@@ -1,0 +1,16 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev'
+}
+
+base {
+    archivesName = "${rootProject.archives_base_name}-common"
+}
+
+neoForge {
+    neoFormVersion = project.neoform_version
+}
+
+dependencies {
+    compileOnly "org.spongepowered:mixin:${project.mixin_version}"
+}

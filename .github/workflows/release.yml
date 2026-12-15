@@ -32,7 +32,7 @@ jobs:
         id: version
         shell: bash
         run: |
-          VERSION="$(sed -n 's/^mod_version = //p' gradle.properties | head -n 1 | tr -d '\r')"
+          VERSION="$(sed -n 's/^mod_version *= *//p' gradle.properties | head -n 1 | tr -d '\r')"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
 

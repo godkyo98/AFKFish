@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.1",
+  "package": "Kyo.afkfish.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [],
+  "client": [
+    "MixinFishHookEntity",
+    "MixinClientPlayNetworkHandler"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

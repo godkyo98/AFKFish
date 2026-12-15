@@ -1,0 +1,60 @@
+{
+  "key.afkfish.open_gui": "I∩פ ɥsᴉℲʞℲ∀ uǝdO",
+  "modmenu.nameTranslation.afkfish": "ɥsᴉℲʞℲ∀",
+  "modmenu.descriptionTranslation.afkfish": "˙ɥsᴉɟ ɐ ɥɔʇɐɔ noʎ uǝɥʍ poɹ ǝɥʇ sʇsɐɔ puɐ ǝuᴉl ǝɥʇ sǝʌǝᴉɹʇǝɹ ʎllɐɔᴉʇɐɯoʇnɐ ʇI",
+
+  "options.afkfish.title": "sƃuᴉʇʇǝS ɥsᴉℲʞℲ∀",
+
+  "options.afkfish.toggle.on": "\u00A7auO",
+  "options.afkfish.toggle.off": "\u00A7eɟɟO",
+
+  "options.afkfish.enable.title": "ɥsᴉℲʞℲ∀ ǝlqɐuƎ",
+  "options.afkfish.enable.tooltip": "˙ɟɟo ɹo uo poɯ ǝɹᴉʇuǝ ǝɥʇ sǝlƃƃo⟘",
+
+  "options.afkfish.multirod.title": "poᴚᴉʇlnW ǝlqɐuƎ",
+  "options.afkfish.multirod.tooltip_0": "˙ʞɐǝɹq ʎǝɥʇ sɐ ʇxǝu ǝɥʇ oʇ ƃuᴉʌoɯ",
+  "options.afkfish.multirod.tooltip_1": "'ɹɐqʇoɥ ǝɥʇ uᴉ spoɹ ǝlqɐlᴉɐʌɐ",
+  "options.afkfish.multirod.tooltip_2": "ǝɥʇ ɟo llɐ ɥƃnoɹɥʇ sǝlɔʎƆ",
+
+  "options.afkfish.break_protection.title": "uoᴉʇɔǝʇoɹԀ ʞɐǝɹq ǝlqɐuƎ",
+  "options.afkfish.break_protection.tooltip_0": "˙ʞɐǝɹq ʎǝɥʇ ǝɹoɟǝq ʎʇᴉlᴉqɐɹnp",
+  "options.afkfish.break_protection.tooltip_1": "ʍol ɥʇᴉʍ spoɹ ƃuᴉsn doʇS",
+
+  "options.afkfish.persistent.title": "ǝpoW ʇuǝʇsᴉsɹǝԀ ǝlqɐuƎ",
+  "options.afkfish.persistent.tooltip_0": "˙ǝɯᴉʇ ɟo spoᴉɹǝd ƃuol ɹoɟ ƃuᴉɥsᴉɟ",
+  "options.afkfish.persistent.tooltip_1": "uǝɥʍ ɹo sǝnssᴉ ƃɐl ɹoɟ lnɟǝsn sᴉ sᴉɥ⟘",
+  "options.afkfish.persistent.tooltip_2": "˙pǝpǝǝu ɟᴉ",
+  "options.afkfish.persistent.tooltip_3": "sʇsɐɔǝɹ puɐ spuoɔǝs 0Ɩ ʎɹǝʌǝ sʞɔǝɥƆ",
+  "options.afkfish.persistent.tooltip_4": "˙puɐɥ uᴉ sᴉ poɹ ɐ ɹǝʌǝuǝɥʍ ʇsɐɔ",
+  "options.afkfish.persistent.tooltip_5": "ʞooɥ ɥsᴉɟ ǝɥʇ dǝǝʞ sʎɐʍlɐ oʇ sᴉɥʇ ǝlqɐuƎ",
+
+  "options.afkfish.sound.title": "uoᴉʇɔǝʇǝp punoS ǝs∩",
+  "options.afkfish.sound.tooltip_0": "\u00A7c˙uoᴉʇɔǝʇǝp",
+  "options.afkfish.sound.tooltip_1": "\u00A7cuʍo sʇᴉ sǝsn ɹǝʎɐldǝlƃuᴉS ˙ɹǝʎɐldᴉʇlnɯ",
+  "options.afkfish.sound.tooltip_2": "\u00A7csʇɔǝɟɟɐ ʎluo uoᴉʇdo sᴉɥʇ :ǝʇoN",
+  "options.afkfish.sound.tooltip_3": "¡ɥɔʇɐɔ ɐ ɹǝƃƃᴉɹʇ ʎlǝslɐɟ uɐɔ ʇᴉ 'sɹnoʎ",
+  "options.afkfish.sound.tooltip_4": "ɹɐǝu ǝɹɐ sʞooɥ ,sɹǝʎɐld ɹǝɥʇo ɟI -",
+  "options.afkfish.sound.tooltip_5": "˙ʞɹoʍ oʇ sᴉɥʇ ɹoɟ ʞooɥ",
+  "options.afkfish.sound.tooltip_6": "ǝɥʇ oʇ ǝsolɔ ʇɐɥʍǝɯos ǝq ʇsnɯ no⅄ -",
+  "options.afkfish.sound.tooltip_7": "\u00A76˙uoᴉʇɔǝʇǝp ʇuǝɯǝʌoɯ ʞooɥ pɹɐpuɐʇs",
+  "options.afkfish.sound.tooltip_8": "\u00A76ǝɥʇ uɐɥʇ ɹǝɥʇɐɹ spunos ɹǝqqoq uo",
+  "options.afkfish.sound.tooltip_9": "\u00A76pǝsɐq uoᴉʇɔǝʇǝp ǝʇɐɹnɔɔɐ ǝɹoɯ 'ɹǝʍǝN",
+
+  "options.afkfish.multiplayer_compat.title": "(ʎʇᴉlᴉqᴉʇɐdɯoƆ poW) uoᴉʇɔǝʇǝp ɹǝʎɐldᴉʇlnW ǝɔɹoℲ",
+  "options.afkfish.multiplayer_compat.tooltip_0": "ɹǝʎɐldᴉʇlnɯ ɟo ǝsn ǝɥʇ sǝɔɹoℲ",
+  "options.afkfish.multiplayer_compat.tooltip_1": "˙ɹǝʎɐldǝlƃuᴉs uᴉ ǝlᴉɥʍ uoᴉʇɔǝʇǝp",
+  "options.afkfish.multiplayer_compat.tooltip_2": "˙spoɯ ʎʇɹɐd pɹᴉɥʇ ɥʇᴉʍ ʎʇᴉlᴉqᴉʇɐdɯoɔ sǝpᴉʌoɹd sᴉɥ⟘",
+
+  "options.afkfish.recast_delay.title": "(sɯ) ʎɐlǝp ʇsɐɔǝᴚ",
+  "options.afkfish.recast_delay.value": "sɯ %d",
+  "options.afkfish.recast_delay.tooltip_0": "˙poɹ ǝɥʇ ƃuᴉʇsɐɔǝɹ puɐ ɥsᴉɟ ɐ",
+  "options.afkfish.recast_delay.tooltip_1": "ƃuᴉɥɔʇɐɔ uǝǝʍʇǝq ʎɐlǝp ǝɥʇ sʇsnɾp∀",
+
+  "options.afkfish.clear_regex.title": "uɹǝʇʇɐԀ ʇɐɥƆ ƃɐ˥ɹɐǝlƆ",
+  "options.afkfish.clear_regex.tooltip_0": "\u00A76˙\u00A7auoᴉssǝɹdxƎ ɹɐlnƃǝᴚ\u00A76 ɐ sᴉ uɹǝʇʇɐd sᴉɥ⟘",
+  "options.afkfish.clear_regex.tooltip_1": "˙ʇɐɥɔ uᴉ pǝɥɔʇɐɯ sᴉ uɹǝʇʇɐd sᴉɥʇ",
+  "options.afkfish.clear_regex.tooltip_2": "uǝɥʍ poɹ ƃuᴉɥsᴉɟ ǝɥʇ ʇsɐɔǝᴚ",
+
+  "options.afkfish.basic.title": "suoᴉʇdO ɔᴉsɐq",
+  "options.afkfish.advanced.title": "suoᴉʇdO pǝɔuɐʌp∀"
+}

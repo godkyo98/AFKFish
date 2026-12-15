@@ -39,3 +39,9 @@ replay_*.log
 # os
 
 *.DS_Store
+
+# verification artifacts and local agent context
+.artifacts/
+.agents/
+AGENTS.md
+FEATURE_MAP.md

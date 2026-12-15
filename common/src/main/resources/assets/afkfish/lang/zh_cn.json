@@ -1,0 +1,60 @@
+{
+  "key.afkfish.open_gui": "打开AFKFish界面",
+  "modmenu.nameTranslation.afkfish": "AFKFish",
+  "modmenu.descriptionTranslation.afkfish": "当钓到鱼时，自动收线并重新抛竿。",
+
+  "options.afkfish.title": "AFKFish设置",
+
+  "options.afkfish.toggle.on": "\u00A7a开",
+  "options.afkfish.toggle.off": "\u00A7e关",
+
+  "options.afkfish.enable.title": "启用AFKFish",
+  "options.afkfish.enable.tooltip": "打开或关闭MOD功能",
+
+  "options.afkfish.multirod.title": "启用多个钓鱼竿",
+  "options.afkfish.multirod.tooltip_0": "顺序使用多个钓鱼竿",
+  "options.afkfish.multirod.tooltip_1": "在当前钓鱼竿损坏时",
+  "options.afkfish.multirod.tooltip_2": "自动切换到下一个钓鱼竿",
+
+  "options.afkfish.break_protection.title": "启用断裂保护",
+  "options.afkfish.break_protection.tooltip_0": "在钓鱼竿断裂之前",
+  "options.afkfish.break_protection.tooltip_1": "停止使用耐久低的钓鱼竿",
+
+  "options.afkfish.persistent.title": "启用持续模式",
+  "options.afkfish.persistent.tooltip_0": "使其始终保持鱼钩为投掷状态",
+  "options.afkfish.persistent.tooltip_1": "每当钓鱼竿在手上时",
+  "options.afkfish.persistent.tooltip_2": "将每10秒检查一次",
+  "options.afkfish.persistent.tooltip_3": "并在需要时重新投掷",
+  "options.afkfish.persistent.tooltip_4": "这对于滞后问题或",
+  "options.afkfish.persistent.tooltip_5": "长时间钓鱼非常有用",
+
+  "options.afkfish.sound.title": "使用声音检测",
+  "options.afkfish.sound.tooltip_0": "\u00A76基于浮标声音的更新",
+  "options.afkfish.sound.tooltip_1": "\u00A76他将更准确的检测收杆时机",
+  "options.afkfish.sound.tooltip_2": "\u00A76而不是简单的浮标移动检测",
+  "options.afkfish.sound.tooltip_3": "- 你必须离钩子很近",
+  "options.afkfish.sound.tooltip_4": "  才能让它正常工作.",
+  "options.afkfish.sound.tooltip_5": "- 如果其他玩家的钩子靠近你的钩子",
+  "options.afkfish.sound.tooltip_6": "  它可能会错误地触发一次收杆!",
+  "options.afkfish.sound.tooltip_7": "\u00A7c注意: 这个选项只影响多人游戏",
+  "options.afkfish.sound.tooltip_8": "\u00A7c单人游戏使用已有的检测事件",
+  "options.afkfish.sound.tooltip_9": "\u00A7c可开启“多人游戏检测”使用",
+
+  "options.afkfish.multiplayer_compat.title": "多人游戏检测",
+  "options.afkfish.multiplayer_compat.tooltip_0": "强制玩家在单人游戏中",
+  "options.afkfish.multiplayer_compat.tooltip_1": "使用多人游戏的检测模式.",
+  "options.afkfish.multiplayer_compat.tooltip_2": "保证第三方MOD的兼容性",
+
+  "options.afkfish.recast_delay.title": "重新投掷延迟",
+  "options.afkfish.recast_delay.value": "%d 毫秒(ms)",
+  "options.afkfish.recast_delay.tooltip_0": "调整收杆和重新投掷钓鱼竿之间的延迟",
+  "options.afkfish.recast_delay.tooltip_1": "以毫秒 (ms) 为单位.",
+
+  "options.afkfish.clear_regex.title": "ClearLag 聊天匹配模式",
+  "options.afkfish.clear_regex.tooltip_0": "使用聊天栏正则表达式",
+  "options.afkfish.clear_regex.tooltip_1": "来触发重新投掷钓鱼竿.",
+  "options.afkfish.clear_regex.tooltip_2": "\u00A76可设置 \u00A7a正则表达式\u00A76.",
+
+  "options.afkfish.basic.title": "基本选项",
+  "options.afkfish.advanced.title": "高级选项"
+}
